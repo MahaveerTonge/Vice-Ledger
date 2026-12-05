@@ -1,0 +1,6 @@
+{
+  "name": "Vice Ledger",
+  "description": "A spoiler-shielded GTA VI campaign missables tracker, side-quest guide, save-slot planner, and personal link vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
